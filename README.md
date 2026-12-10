@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @yKaap and i have 16 yo 
-- 🌱 I’m currently learning C, C++ at ITI R.Elia
-- 📫 How to reach me? On Discord: _pakko.
+👋 Yo, I'm @yKaap
 
-<!---
-yKaap/yKaap is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💀 16 y/o | Aspiring Developer
+⚡ Currently learning C & C++ at ITI R. Elia
+💻 Coding my way through life
+🔥 Always learning, always improving
+📡 Discord: _pakko
+🗿 Stay chill, keep coding.
