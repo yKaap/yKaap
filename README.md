@@ -2,7 +2,7 @@
 
 💀 16 y/o | Aspiring Developer
 
-⚡ Currently learning C & C++ at ITI R. Elia
+⚡ Currently learning C, C++, JavaScript, HTML     at ITI R. Elia
 
 💻 Coding my way through life
 
