@@ -1,13 +1,27 @@
-👋 Yo, I'm @yKaap
+👋 Hey, I'm yKaap!
 
-💀 16 y/o | Aspiring Developer
+💻 Student | Aspiring Developer | C C++ JS HTML
 
-⚡ Currently learning C, C++, JavaScript, HTML     at ITI R. Elia
+Welcome to my GitHub profile!
 
-💻 Coding my way through life
+I'm a student at ITI R. Elia, passionate about programming and technology.
 
-🔥 Always learning, always improving
+🚀 About Me
+🌱 Currently learning C and C++
+💡 Working on personal and school projects
+🎯 Improving my programming skills every day
+🔍 Interested in software development
+🛠️ Languages & Tools
+C
+C++
+HTML
+JavaScript
+VS Code
+📂 Featured Projects
+🏆 Struct Arcade Leaderboard
+🎫 Custom-Ticket
+💻 More projects coming soon!
+📫 Connect with Me
+Discord: _pakko
 
-📡 Discord: _pakko
-
-🗿 Stay chill, keep coding.
+⭐ Thanks for visiting my profile!
